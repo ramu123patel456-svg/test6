@@ -1,4 +1,8 @@
-import { defineConfig } from "vite";
+import { defineConfig } from 'vite';
+
+export default defineConfig({
+  base: '/PYAAR-EXE/',
+});
 import tailwindcss from "tailwindcss";
 import autoprefixer from "autoprefixer";
 
