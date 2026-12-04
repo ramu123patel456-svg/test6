@@ -1,4 +1,4 @@
-import './style.css';
+import '/style.css';
 import { io } from "socket.io-client";
 import { createUniverse } from "./scenes/UniverseScene.js";
 import { letterText, memories, surpriseMessage } from "./content.js";
